@@ -35,3 +35,6 @@ output/
 
 # WorkBuddy workspace data
 .workbuddy/
+
+# WorkBuddy workspace data (local)
+.workbuddy-ai/
